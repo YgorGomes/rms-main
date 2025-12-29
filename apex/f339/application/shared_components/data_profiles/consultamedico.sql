@@ -1,0 +1,215 @@
+prompt --application/shared_components/data_profiles/consultamedico
+begin
+--   Manifest
+--     DATA PROFILE: consultaMedico
+--   Manifest End
+wwv_flow_imp.component_begin (
+ p_version_yyyy_mm_dd=>'2024.11.30'
+,p_release=>'24.2.11'
+,p_default_workspace_id=>14422258495952708
+,p_default_application_id=>339
+,p_default_id_offset=>119132433203042183
+,p_default_owner=>'RMSOWN'
+);
+wwv_flow_imp_shared.create_data_profile(
+ p_id=>wwv_flow_imp.id(368300298099522178)
+,p_name=>'consultaMedico'
+,p_format=>'JSON'
+,p_use_raw_json_selectors=>false
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(368306775899560885)
+,p_data_profile_id=>wwv_flow_imp.id(368300298099522178)
+,p_name=>'URLFOTO'
+,p_sequence=>1
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'doutor.urlFoto'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(368307244704560886)
+,p_data_profile_id=>wwv_flow_imp.id(368300298099522178)
+,p_name=>'IDDOUTOR'
+,p_sequence=>2
+,p_column_type=>'DATA'
+,p_data_type=>'NUMBER'
+,p_has_time_zone=>false
+,p_selector=>'doutor.idDoutor'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(368307779712560886)
+,p_data_profile_id=>wwv_flow_imp.id(368300298099522178)
+,p_name=>'ESPECIALIDADE'
+,p_sequence=>3
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'doutor.especialidade'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(368308300991560886)
+,p_data_profile_id=>wwv_flow_imp.id(368300298099522178)
+,p_name=>'NOMEPROFISSIONAL'
+,p_sequence=>4
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'doutor.nomeProfissional'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(368308765605560887)
+,p_data_profile_id=>wwv_flow_imp.id(368300298099522178)
+,p_name=>'FORMACAOACADEMICA'
+,p_sequence=>5
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'doutor.formacaoAcademica'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(368309324157560887)
+,p_data_profile_id=>wwv_flow_imp.id(368300298099522178)
+,p_name=>'STATUS'
+,p_sequence=>6
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'status'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(368309734006560887)
+,p_data_profile_id=>wwv_flow_imp.id(368300298099522178)
+,p_name=>'SINTOMAS'
+,p_sequence=>7
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'sintomas'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(368310256198560887)
+,p_data_profile_id=>wwv_flow_imp.id(368300298099522178)
+,p_name=>'IDPACIENTE'
+,p_sequence=>8
+,p_column_type=>'DATA'
+,p_data_type=>'NUMBER'
+,p_has_time_zone=>false
+,p_selector=>'idPaciente'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(368310790483560888)
+,p_data_profile_id=>wwv_flow_imp.id(368300298099522178)
+,p_name=>'CPFPACIENTE'
+,p_sequence=>9
+,p_column_type=>'DATA'
+,p_data_type=>'NUMBER'
+,p_has_time_zone=>false
+,p_selector=>'cpfPaciente'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(368311309193560888)
+,p_data_profile_id=>wwv_flow_imp.id(368300298099522178)
+,p_name=>'DATACRIACAO'
+,p_sequence=>10
+,p_column_type=>'DATA'
+,p_data_type=>'TIMESTAMP WITH TIME ZONE'
+,p_format_mask=>'YYYY"-"MM"-"DD"T"HH24":"MI:SS"."FF9TZR'
+,p_has_time_zone=>true
+,p_selector=>'dataCriacao'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(368311736789560888)
+,p_data_profile_id=>wwv_flow_imp.id(368300298099522178)
+,p_name=>'FIMCONSULTA'
+,p_sequence=>11
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_format_mask=>'YYYY"-"MM"-"DD"T"HH24":"MI:SS"."FF9TZR'
+,p_has_time_zone=>true
+,p_selector=>'fimConsulta'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(368312297005560889)
+,p_data_profile_id=>wwv_flow_imp.id(368300298099522178)
+,p_name=>'CODIGOSTATUS'
+,p_sequence=>12
+,p_column_type=>'DATA'
+,p_data_type=>'NUMBER'
+,p_has_time_zone=>false
+,p_selector=>'codigoStatus'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(368312769326560889)
+,p_data_profile_id=>wwv_flow_imp.id(368300298099522178)
+,p_name=>'IDCONSULTADR'
+,p_sequence=>13
+,p_column_type=>'DATA'
+,p_data_type=>'NUMBER'
+,p_has_time_zone=>false
+,p_selector=>'idConsultaDr'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(368313262728560889)
+,p_data_profile_id=>wwv_flow_imp.id(368300298099522178)
+,p_name=>'NOMEPACIENTE'
+,p_sequence=>14
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'nomePaciente'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(368313831241560889)
+,p_data_profile_id=>wwv_flow_imp.id(368300298099522178)
+,p_name=>'EMAILPACIENTE'
+,p_sequence=>15
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'emailPaciente'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(368314305679560890)
+,p_data_profile_id=>wwv_flow_imp.id(368300298099522178)
+,p_name=>'INICIOCONSULTA'
+,p_sequence=>16
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_format_mask=>'YYYY"-"MM"-"DD"T"HH24":"MI:SS"."FF9TZR'
+,p_has_time_zone=>true
+,p_selector=>'inicioConsulta'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(368314750531560890)
+,p_data_profile_id=>wwv_flow_imp.id(368300298099522178)
+,p_name=>'URLTELEMEDICINA'
+,p_sequence=>17
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'urlTelemedicina'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(370115370266680197)
+,p_data_profile_id=>wwv_flow_imp.id(368300298099522178)
+,p_name=>'CODIGOEXTERNODEPENDENTE'
+,p_sequence=>27
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>255
+,p_has_time_zone=>true
+,p_selector=>'codigoExternoDependente'
+);
+wwv_flow_imp.component_end;
+end;
+/

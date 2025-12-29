@@ -1,0 +1,295 @@
+prompt --application/shared_components/data_profiles/listarfaturasiugu
+begin
+--   Manifest
+--     DATA PROFILE: listarFaturasIUGU
+--   Manifest End
+wwv_flow_imp.component_begin (
+ p_version_yyyy_mm_dd=>'2024.11.30'
+,p_release=>'24.2.11'
+,p_default_workspace_id=>14422258495952708
+,p_default_application_id=>339
+,p_default_id_offset=>119132433203042183
+,p_default_owner=>'RMSOWN'
+);
+wwv_flow_imp_shared.create_data_profile(
+ p_id=>wwv_flow_imp.id(251821609882471365)
+,p_name=>'listarFaturasIUGU'
+,p_format=>'JSON'
+,p_use_raw_json_selectors=>false
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(251826947781486417)
+,p_data_profile_id=>wwv_flow_imp.id(251821609882471365)
+,p_name=>'PO_LR'
+,p_sequence=>1
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'po_LR'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(251827445957486417)
+,p_data_profile_id=>wwv_flow_imp.id(251821609882471365)
+,p_name=>'PO_BIN'
+,p_sequence=>2
+,p_column_type=>'DATA'
+,p_data_type=>'NUMBER'
+,p_has_time_zone=>false
+,p_selector=>'po_bin'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(251827916288486417)
+,p_data_profile_id=>wwv_flow_imp.id(251821609882471365)
+,p_name=>'PO_PDF'
+,p_sequence=>3
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'po_pdf'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(251828434514486417)
+,p_data_profile_id=>wwv_flow_imp.id(251821609882471365)
+,p_name=>'PO_URL'
+,p_sequence=>4
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'po_url'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(251828940379486418)
+,p_data_profile_id=>wwv_flow_imp.id(251821609882471365)
+,p_name=>'PO_ERROS'
+,p_sequence=>5
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'po_erros'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(251829414916486418)
+,p_data_profile_id=>wwv_flow_imp.id(251821609882471365)
+,p_name=>'PO_TOKEN'
+,p_sequence=>6
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'po_token'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(251829881210486418)
+,p_data_profile_id=>wwv_flow_imp.id(251821609882471365)
+,p_name=>'PO_STATUS'
+,p_sequence=>7
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'po_status'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(251830431475486418)
+,p_data_profile_id=>wwv_flow_imp.id(251821609882471365)
+,p_name=>'P_PARCELAS'
+,p_sequence=>8
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'p_parcelas'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(251830936249486418)
+,p_data_profile_id=>wwv_flow_imp.id(251821609882471365)
+,p_name=>'PO_SUCESSO'
+,p_sequence=>9
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'po_sucesso'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(251831376636486419)
+,p_data_profile_id=>wwv_flow_imp.id(251821609882471365)
+,p_name=>'PO_BANDEIRA'
+,p_sequence=>10
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'po_bandeira'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(251831881070486419)
+,p_data_profile_id=>wwv_flow_imp.id(251821609882471365)
+,p_name=>'PO_MENSAGEM'
+,p_sequence=>11
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'po_mensagem'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(251832385037486419)
+,p_data_profile_id=>wwv_flow_imp.id(251821609882471365)
+,p_name=>'P_PLATAFORMA'
+,p_sequence=>12
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'p_plataforma'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(251832944003486419)
+,p_data_profile_id=>wwv_flow_imp.id(251821609882471365)
+,p_name=>'PO_ID_FATURA'
+,p_sequence=>13
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'po_id_fatura'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(251833419799486419)
+,p_data_profile_id=>wwv_flow_imp.id(251821609882471365)
+,p_name=>'PO_REVERSIVEL'
+,p_sequence=>14
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'po_reversivel'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(251833935111486420)
+,p_data_profile_id=>wwv_flow_imp.id(251821609882471365)
+,p_name=>'P_CODIGO_FATURA'
+,p_sequence=>15
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'p_codigo_fatura'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(251834432556486420)
+,p_data_profile_id=>wwv_flow_imp.id(251821609882471365)
+,p_name=>'PO_IDENTIFICACAO'
+,p_sequence=>16
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'po_identificacao'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(251834907190486420)
+,p_data_profile_id=>wwv_flow_imp.id(251821609882471365)
+,p_name=>'P_ID_BENEFICIARIO'
+,p_sequence=>17
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'p_id_beneficiario'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(251835448057486420)
+,p_data_profile_id=>wwv_flow_imp.id(251821609882471365)
+,p_name=>'PO_DATA_PAGAMENTO'
+,p_sequence=>18
+,p_column_type=>'DATA'
+,p_data_type=>'TIMESTAMP WITH TIME ZONE'
+,p_format_mask=>'YYYY"-"MM"-"DD"T"HH24":"MI:SSTZR'
+,p_has_time_zone=>true
+,p_selector=>'po_data_pagamento'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(251835941842486420)
+,p_data_profile_id=>wwv_flow_imp.id(251821609882471365)
+,p_name=>'P_DESCONTO_CENTAVOS'
+,p_sequence=>19
+,p_column_type=>'DATA'
+,p_data_type=>'NUMBER'
+,p_has_time_zone=>false
+,p_selector=>'p_desconto_centavos'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(251836426099486420)
+,p_data_profile_id=>wwv_flow_imp.id(251821609882471365)
+,p_name=>'P_ID_BENEFICIARIO_IUGU'
+,p_sequence=>20
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'p_id_beneficiario_iugu'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(251836869330486421)
+,p_data_profile_id=>wwv_flow_imp.id(251821609882471365)
+,p_name=>'PO_MENSAGEM_INFORMATIVA'
+,p_sequence=>21
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'po_mensagem_informativa'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(251837421023486421)
+,p_data_profile_id=>wwv_flow_imp.id(251821609882471365)
+,p_name=>'P_ID_CARTAO_FORMA_PAGAMENTO'
+,p_sequence=>22
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'p_id_cartao_forma_pagamento'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(252840608333359798)
+,p_data_profile_id=>wwv_flow_imp.id(251821609882471365)
+,p_name=>'P_ITENS'
+,p_sequence=>23
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'p_itens'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(253101383074946312)
+,p_data_profile_id=>wwv_flow_imp.id(251821609882471365)
+,p_name=>'PO_VALOR_TOTAL'
+,p_sequence=>24
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'po_valor_total'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(253104272040946314)
+,p_data_profile_id=>wwv_flow_imp.id(251821609882471365)
+,p_name=>'PO_CARTAO_MASCARADO'
+,p_sequence=>25
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'po_cartao_mascarado'
+);
+wwv_flow_imp.component_end;
+end;
+/

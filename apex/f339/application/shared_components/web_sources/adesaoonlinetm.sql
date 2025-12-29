@@ -1,0 +1,294 @@
+prompt --application/shared_components/web_sources/adesaoonlinetm
+begin
+--   Manifest
+--     WEB SOURCE: adesaoOnlineTM
+--   Manifest End
+wwv_flow_imp.component_begin (
+ p_version_yyyy_mm_dd=>'2024.11.30'
+,p_release=>'24.2.11'
+,p_default_workspace_id=>14422258495952708
+,p_default_application_id=>339
+,p_default_id_offset=>119132433203042183
+,p_default_owner=>'RMSOWN'
+);
+wwv_flow_imp_shared.create_web_source_module(
+ p_id=>wwv_flow_imp.id(391988545682833961)
+,p_name=>'adesaoOnlineTM'
+,p_static_id=>'adesaoOnlineTM'
+,p_web_source_type=>'NATIVE_ORDS'
+,p_data_profile_id=>wwv_flow_imp.id(391987487570833956)
+,p_remote_server_id=>wwv_flow_imp.id(37810175134821020)
+,p_url_path_prefix=>'apiprod/cadastro-online'
+,p_pass_ecid=>true
+,p_attribute_01=>'N'
+,p_version_scn=>1
+);
+wwv_flow_imp_shared.create_web_source_param(
+ p_id=>wwv_flow_imp.id(391990365011833965)
+,p_web_src_module_id=>wwv_flow_imp.id(391988545682833961)
+,p_name=>'x-api-key'
+,p_param_type=>'HEADER'
+,p_data_type=>'VARCHAR2'
+,p_is_required=>false
+,p_value=>'ux5vs3Yuzf71S3y46eBVC50kUCQYg5Wl8sOuCENQ'
+);
+wwv_flow_imp_shared.create_web_source_operation(
+ p_id=>wwv_flow_imp.id(391989132315833963)
+,p_web_src_module_id=>wwv_flow_imp.id(391988545682833961)
+,p_operation=>'POST'
+,p_database_operation=>'FETCH_COLLECTION'
+,p_url_pattern=>'.'
+,p_request_body_template=>wwv_flow_string.join(wwv_flow_t_varchar2(
+'{',
+' "IdentificacaoPessoa":   "#IDENTIFICACAOPESSOA#", ',
+' "CodigoCarteira":        "#CODIGOCARTEIRA#", ',
+' "Nome":                  "#NOME#", ',
+' "CPFCNPJ":               "#CPFCNPJ#", ',
+' "DataNascimento":        "#DATANASCIMENTO#", ',
+' "Sexo":                  "#SEXO#",',
+' "TipoPessoa":            "#TIPOPESSOA#",',
+' "StatusBeneficiario":    "#STATUSBENEFICIARIO#",',
+' "CodigoEmpresa":         "#CODIGOEMPRESA#",',
+' "CodigoSubempresa":      "#CODIGOSUBEMPRESA#",',
+' "Produtos":              "#PRODUTOS#",',
+' "Email":                 "#EMAIL#",',
+' "LogradouroResidencial": "#LOGRADOURORESIDENCIAL#",',
+' "CEPResidencial":        "#CEPRESIDENCIAL#",',
+' "BairroResidencial":     "#BAIRRORESIDENCIAL#",',
+' "MunicipioResidencial":  "#MUNICIPIORESIDENCIAL#",',
+' "EstadoResidencial":     "#ESTADORESIDENCIAL#",',
+' "PaisResidencial":       "#PAISRESIDENCIAL#",',
+' "TelefoneComercial":     "#TELEFONECOMERCIAL#",',
+' "TelefoneCelular":       "#TELEFONECELULAR#",',
+' "TelefoneResidencial":   "#TELEFONERESIDENCIAL#",',
+' "BeneficiarioTitular":   "#BENEFICIARIOTITULAR#"',
+'}'))
+,p_force_error_for_http_404=>false
+,p_allow_fetch_all_rows=>false
+);
+wwv_flow_imp_shared.create_web_source_param(
+ p_id=>wwv_flow_imp.id(367487784871988150)
+,p_web_src_module_id=>wwv_flow_imp.id(391988545682833961)
+,p_web_src_operation_id=>wwv_flow_imp.id(391989132315833963)
+,p_name=>'RESPONSE'
+,p_param_type=>'BODY'
+,p_is_required=>false
+,p_direction=>'OUT'
+);
+wwv_flow_imp_shared.create_web_source_param(
+ p_id=>wwv_flow_imp.id(391995142961837879)
+,p_web_src_module_id=>wwv_flow_imp.id(391988545682833961)
+,p_web_src_operation_id=>wwv_flow_imp.id(391989132315833963)
+,p_name=>'IDENTIFICACAOPESSOA'
+,p_param_type=>'BODY'
+,p_data_type=>'VARCHAR2'
+,p_is_required=>false
+);
+wwv_flow_imp_shared.create_web_source_param(
+ p_id=>wwv_flow_imp.id(391995508447838609)
+,p_web_src_module_id=>wwv_flow_imp.id(391988545682833961)
+,p_web_src_operation_id=>wwv_flow_imp.id(391989132315833963)
+,p_name=>'CODIGOCARTEIRA'
+,p_param_type=>'BODY'
+,p_data_type=>'VARCHAR2'
+,p_is_required=>false
+);
+wwv_flow_imp_shared.create_web_source_param(
+ p_id=>wwv_flow_imp.id(392154689173892087)
+,p_web_src_module_id=>wwv_flow_imp.id(391988545682833961)
+,p_web_src_operation_id=>wwv_flow_imp.id(391989132315833963)
+,p_name=>'NOME'
+,p_param_type=>'BODY'
+,p_data_type=>'VARCHAR2'
+,p_is_required=>false
+);
+wwv_flow_imp_shared.create_web_source_param(
+ p_id=>wwv_flow_imp.id(392156063322956936)
+,p_web_src_module_id=>wwv_flow_imp.id(391988545682833961)
+,p_web_src_operation_id=>wwv_flow_imp.id(391989132315833963)
+,p_name=>'CPFCNPJ'
+,p_param_type=>'BODY'
+,p_data_type=>'VARCHAR2'
+,p_is_required=>false
+);
+wwv_flow_imp_shared.create_web_source_param(
+ p_id=>wwv_flow_imp.id(392157829756989267)
+,p_web_src_module_id=>wwv_flow_imp.id(391988545682833961)
+,p_web_src_operation_id=>wwv_flow_imp.id(391989132315833963)
+,p_name=>'DATANASCIMENTO'
+,p_param_type=>'BODY'
+,p_data_type=>'VARCHAR2'
+,p_is_required=>false
+);
+wwv_flow_imp_shared.create_web_source_param(
+ p_id=>wwv_flow_imp.id(392158211183989695)
+,p_web_src_module_id=>wwv_flow_imp.id(391988545682833961)
+,p_web_src_operation_id=>wwv_flow_imp.id(391989132315833963)
+,p_name=>'SEXO'
+,p_param_type=>'BODY'
+,p_data_type=>'VARCHAR2'
+,p_is_required=>false
+);
+wwv_flow_imp_shared.create_web_source_param(
+ p_id=>wwv_flow_imp.id(392169820593042190)
+,p_web_src_module_id=>wwv_flow_imp.id(391988545682833961)
+,p_web_src_operation_id=>wwv_flow_imp.id(391989132315833963)
+,p_name=>'TIPOPESSOA'
+,p_param_type=>'BODY'
+,p_data_type=>'VARCHAR2'
+,p_is_required=>false
+);
+wwv_flow_imp_shared.create_web_source_param(
+ p_id=>wwv_flow_imp.id(392170216579043300)
+,p_web_src_module_id=>wwv_flow_imp.id(391988545682833961)
+,p_web_src_operation_id=>wwv_flow_imp.id(391989132315833963)
+,p_name=>'STATUSBENEFICIARIO'
+,p_param_type=>'BODY'
+,p_data_type=>'VARCHAR2'
+,p_is_required=>false
+);
+wwv_flow_imp_shared.create_web_source_param(
+ p_id=>wwv_flow_imp.id(392170671181044269)
+,p_web_src_module_id=>wwv_flow_imp.id(391988545682833961)
+,p_web_src_operation_id=>wwv_flow_imp.id(391989132315833963)
+,p_name=>'CODIGOEMPRESA'
+,p_param_type=>'BODY'
+,p_data_type=>'VARCHAR2'
+,p_is_required=>false
+);
+wwv_flow_imp_shared.create_web_source_param(
+ p_id=>wwv_flow_imp.id(392171020981044678)
+,p_web_src_module_id=>wwv_flow_imp.id(391988545682833961)
+,p_web_src_operation_id=>wwv_flow_imp.id(391989132315833963)
+,p_name=>'CODIGOSUBEMPRESA'
+,p_param_type=>'BODY'
+,p_data_type=>'VARCHAR2'
+,p_is_required=>false
+);
+wwv_flow_imp_shared.create_web_source_param(
+ p_id=>wwv_flow_imp.id(392171403422045773)
+,p_web_src_module_id=>wwv_flow_imp.id(391988545682833961)
+,p_web_src_operation_id=>wwv_flow_imp.id(391989132315833963)
+,p_name=>'PRODUTOS'
+,p_param_type=>'BODY'
+,p_data_type=>'VARCHAR2'
+,p_is_required=>false
+);
+wwv_flow_imp_shared.create_web_source_param(
+ p_id=>wwv_flow_imp.id(392185439728489256)
+,p_web_src_module_id=>wwv_flow_imp.id(391988545682833961)
+,p_web_src_operation_id=>wwv_flow_imp.id(391989132315833963)
+,p_name=>'EMAIL'
+,p_param_type=>'BODY'
+,p_data_type=>'VARCHAR2'
+,p_is_required=>false
+);
+wwv_flow_imp_shared.create_web_source_param(
+ p_id=>wwv_flow_imp.id(392185834639489884)
+,p_web_src_module_id=>wwv_flow_imp.id(391988545682833961)
+,p_web_src_operation_id=>wwv_flow_imp.id(391989132315833963)
+,p_name=>'LOGRADOURORESIDENCIAL'
+,p_param_type=>'BODY'
+,p_data_type=>'VARCHAR2'
+,p_is_required=>false
+);
+wwv_flow_imp_shared.create_web_source_param(
+ p_id=>wwv_flow_imp.id(392186217257490717)
+,p_web_src_module_id=>wwv_flow_imp.id(391988545682833961)
+,p_web_src_operation_id=>wwv_flow_imp.id(391989132315833963)
+,p_name=>'CEPRESIDENCIAL'
+,p_param_type=>'BODY'
+,p_data_type=>'VARCHAR2'
+,p_is_required=>false
+);
+wwv_flow_imp_shared.create_web_source_param(
+ p_id=>wwv_flow_imp.id(392186682701491641)
+,p_web_src_module_id=>wwv_flow_imp.id(391988545682833961)
+,p_web_src_operation_id=>wwv_flow_imp.id(391989132315833963)
+,p_name=>'BAIRRORESIDENCIAL'
+,p_param_type=>'BODY'
+,p_data_type=>'VARCHAR2'
+,p_is_required=>false
+);
+wwv_flow_imp_shared.create_web_source_param(
+ p_id=>wwv_flow_imp.id(392187153848494211)
+,p_web_src_module_id=>wwv_flow_imp.id(391988545682833961)
+,p_web_src_operation_id=>wwv_flow_imp.id(391989132315833963)
+,p_name=>'MUNICIPIORESIDENCIAL'
+,p_param_type=>'BODY'
+,p_data_type=>'VARCHAR2'
+,p_is_required=>false
+);
+wwv_flow_imp_shared.create_web_source_param(
+ p_id=>wwv_flow_imp.id(392188233408501371)
+,p_web_src_module_id=>wwv_flow_imp.id(391988545682833961)
+,p_web_src_operation_id=>wwv_flow_imp.id(391989132315833963)
+,p_name=>'ESTADORESIDENCIAL'
+,p_param_type=>'BODY'
+,p_data_type=>'VARCHAR2'
+,p_is_required=>false
+);
+wwv_flow_imp_shared.create_web_source_param(
+ p_id=>wwv_flow_imp.id(392188600161502440)
+,p_web_src_module_id=>wwv_flow_imp.id(391988545682833961)
+,p_web_src_operation_id=>wwv_flow_imp.id(391989132315833963)
+,p_name=>'PAISRESIDENCIAL'
+,p_param_type=>'BODY'
+,p_data_type=>'VARCHAR2'
+,p_is_required=>false
+);
+wwv_flow_imp_shared.create_web_source_param(
+ p_id=>wwv_flow_imp.id(392189188853503097)
+,p_web_src_module_id=>wwv_flow_imp.id(391988545682833961)
+,p_web_src_operation_id=>wwv_flow_imp.id(391989132315833963)
+,p_name=>'TELEFONECOMERCIAL'
+,p_param_type=>'BODY'
+,p_data_type=>'VARCHAR2'
+,p_is_required=>false
+);
+wwv_flow_imp_shared.create_web_source_param(
+ p_id=>wwv_flow_imp.id(392189503211503822)
+,p_web_src_module_id=>wwv_flow_imp.id(391988545682833961)
+,p_web_src_operation_id=>wwv_flow_imp.id(391989132315833963)
+,p_name=>'TELEFONECELULAR'
+,p_param_type=>'BODY'
+,p_data_type=>'VARCHAR2'
+,p_is_required=>false
+);
+wwv_flow_imp_shared.create_web_source_param(
+ p_id=>wwv_flow_imp.id(392189920595505370)
+,p_web_src_module_id=>wwv_flow_imp.id(391988545682833961)
+,p_web_src_operation_id=>wwv_flow_imp.id(391989132315833963)
+,p_name=>'TELEFONERESIDENCIAL'
+,p_param_type=>'BODY'
+,p_data_type=>'VARCHAR2'
+,p_is_required=>false
+);
+wwv_flow_imp_shared.create_web_source_param(
+ p_id=>wwv_flow_imp.id(392190350581506217)
+,p_web_src_module_id=>wwv_flow_imp.id(391988545682833961)
+,p_web_src_operation_id=>wwv_flow_imp.id(391989132315833963)
+,p_name=>'BENEFICIARIOTITULAR'
+,p_param_type=>'BODY'
+,p_data_type=>'VARCHAR2'
+,p_is_required=>false
+);
+wwv_flow_imp_shared.create_web_source_operation(
+ p_id=>wwv_flow_imp.id(391989557939833963)
+,p_web_src_module_id=>wwv_flow_imp.id(391988545682833961)
+,p_operation=>'PUT'
+,p_database_operation=>'UPDATE'
+,p_url_pattern=>'/:id'
+,p_allow_fetch_all_rows=>false
+);
+wwv_flow_imp_shared.create_web_source_operation(
+ p_id=>wwv_flow_imp.id(391989925072833963)
+,p_web_src_module_id=>wwv_flow_imp.id(391988545682833961)
+,p_operation=>'DELETE'
+,p_database_operation=>'DELETE'
+,p_url_pattern=>'/:id'
+,p_allow_fetch_all_rows=>false
+);
+wwv_flow_imp.component_end;
+end;
+/

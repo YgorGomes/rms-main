@@ -1,0 +1,47 @@
+prompt --application/pages/page_00079
+begin
+--   Manifest
+--     PAGE: 00079
+--   Manifest End
+wwv_flow_imp.component_begin (
+ p_version_yyyy_mm_dd=>'2024.11.30'
+,p_release=>'24.2.11'
+,p_default_workspace_id=>14422258495952708
+,p_default_application_id=>339
+,p_default_id_offset=>119132433203042183
+,p_default_owner=>'RMSOWN'
+);
+wwv_flow_imp_page.create_page(
+ p_id=>79
+,p_name=>unistr('RMS-CESTA B\00C1SICA')
+,p_alias=>unistr('CESTA-B\00C1SICA')
+,p_page_mode=>'MODAL'
+,p_step_title=>unistr('Cesta B\00E1sica')
+,p_autocomplete_on_off=>'OFF'
+,p_inline_css=>wwv_flow_string.join(wwv_flow_t_varchar2(
+'.t-Region--noUI>.t-Region-bodyWrap>.t-Region-body {',
+'    text-align: -webkit-center;',
+'}',
+'',
+'t-Form-fieldContainer--radioButtonGroup .apex-item-group--rc input + label, .apex-button-group input + label, .t-Button:not(.t-Button--simple), .ui-button, .a-Button, .a-Button.a-Button--popupLOV, .a-IG-button.a-IG-button--controls {',
+'    color: #404040;',
+'}'))
+,p_page_template_options=>'#DEFAULT#'
+,p_page_component_map=>'11'
+);
+wwv_flow_imp_page.create_page_plug(
+ p_id=>wwv_flow_imp.id(261565646465611292)
+,p_plug_name=>'IMG'
+,p_region_template_options=>'#DEFAULT#:t-Region--noPadding:t-Region--removeHeader:t-Region--noUI:t-Region--scrollBody:margin-left-md:margin-right-sm'
+,p_plug_template=>wwv_flow_imp.id(401075721993715737)
+,p_plug_display_sequence=>20
+,p_include_in_reg_disp_sel_yn=>'Y'
+,p_location=>null
+,p_plug_source=>'<img src="#APP_IMAGES#bannerCheckupMobile.jpg" style="height: 53rem;">'
+,p_attributes=>wwv_flow_t_plugin_attributes(wwv_flow_t_varchar2(
+  'expand_shortcuts', 'N',
+  'output_as', 'HTML')).to_clob
+);
+wwv_flow_imp.component_end;
+end;
+/

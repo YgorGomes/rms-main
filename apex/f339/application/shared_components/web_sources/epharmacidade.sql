@@ -1,0 +1,62 @@
+prompt --application/shared_components/web_sources/epharmacidade
+begin
+--   Manifest
+--     WEB SOURCE: ePharmaCidade
+--   Manifest End
+wwv_flow_imp.component_begin (
+ p_version_yyyy_mm_dd=>'2024.11.30'
+,p_release=>'24.2.11'
+,p_default_workspace_id=>14422258495952708
+,p_default_application_id=>339
+,p_default_id_offset=>119132433203042183
+,p_default_owner=>'RMSOWN'
+);
+wwv_flow_imp_shared.create_web_source_module(
+ p_id=>wwv_flow_imp.id(410113870995241284)
+,p_name=>'ePharmaCidade'
+,p_static_id=>'ePharmaCidade'
+,p_web_source_type=>'NATIVE_HTTP'
+,p_data_profile_id=>wwv_flow_imp.id(410113100825241279)
+,p_remote_server_id=>wwv_flow_imp.id(34807443490847760)
+,p_url_path_prefix=>'/apiprod/epharma/rede-credenciada/cidades'
+,p_pass_ecid=>true
+,p_version_scn=>1
+);
+wwv_flow_imp_shared.create_web_source_param(
+ p_id=>wwv_flow_imp.id(410114545362241291)
+,p_web_src_module_id=>wwv_flow_imp.id(410113870995241284)
+,p_name=>'x-api-key'
+,p_param_type=>'HEADER'
+,p_data_type=>'VARCHAR2'
+,p_is_required=>false
+,p_value=>'WFZxCLMipX5a1CwqbywRr4ey4GQvOhDi7nLxc6Kw'
+);
+wwv_flow_imp_shared.create_web_source_param(
+ p_id=>wwv_flow_imp.id(410114931792241291)
+,p_web_src_module_id=>wwv_flow_imp.id(410113870995241284)
+,p_name=>'plano'
+,p_param_type=>'QUERY_STRING'
+,p_data_type=>'VARCHAR2'
+,p_is_required=>false
+,p_value=>'60201'
+);
+wwv_flow_imp_shared.create_web_source_param(
+ p_id=>wwv_flow_imp.id(410115297873241291)
+,p_web_src_module_id=>wwv_flow_imp.id(410113870995241284)
+,p_name=>'uf'
+,p_param_type=>'QUERY_STRING'
+,p_data_type=>'VARCHAR2'
+,p_is_required=>false
+,p_value=>'SP'
+);
+wwv_flow_imp_shared.create_web_source_operation(
+ p_id=>wwv_flow_imp.id(410114117725241289)
+,p_web_src_module_id=>wwv_flow_imp.id(410113870995241284)
+,p_operation=>'GET'
+,p_database_operation=>'FETCH_COLLECTION'
+,p_url_pattern=>'.'
+,p_force_error_for_http_404=>false
+);
+wwv_flow_imp.component_end;
+end;
+/

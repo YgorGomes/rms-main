@@ -1,0 +1,142 @@
+prompt --application/shared_components/web_sources/listarfaturasiugu
+begin
+--   Manifest
+--     WEB SOURCE: listarFaturasIUGU
+--   Manifest End
+wwv_flow_imp.component_begin (
+ p_version_yyyy_mm_dd=>'2024.11.30'
+,p_release=>'24.2.11'
+,p_default_workspace_id=>14422258495952708
+,p_default_application_id=>339
+,p_default_id_offset=>119132433203042183
+,p_default_owner=>'RMSOWN'
+);
+wwv_flow_imp_shared.create_web_source_module(
+ p_id=>wwv_flow_imp.id(251822723124471375)
+,p_name=>'listarFaturasIUGU'
+,p_static_id=>'listarFaturasIUGU'
+,p_web_source_type=>'NATIVE_HTTP'
+,p_data_profile_id=>wwv_flow_imp.id(251821609882471365)
+,p_remote_server_id=>wwv_flow_imp.id(69311739507377402)
+,p_url_path_prefix=>'/prd-v1/rms7/faturas'
+,p_pass_ecid=>true
+,p_version_scn=>1
+);
+wwv_flow_imp_shared.create_web_source_param(
+ p_id=>wwv_flow_imp.id(180778861921817141)
+,p_web_src_module_id=>wwv_flow_imp.id(251822723124471375)
+,p_name=>'x-api-key'
+,p_param_type=>'HEADER'
+,p_data_type=>'VARCHAR2'
+,p_is_required=>false
+,p_value=>'v1oDnBW7Ei1kiCytiIbh456R2W97ufF58MLXyosi'
+);
+wwv_flow_imp_shared.create_web_source_param(
+ p_id=>wwv_flow_imp.id(251825113413480948)
+,p_web_src_module_id=>wwv_flow_imp.id(251822723124471375)
+,p_name=>'filtro_status'
+,p_param_type=>'HEADER'
+,p_data_type=>'VARCHAR2'
+,p_is_required=>false
+);
+wwv_flow_imp_shared.create_web_source_param(
+ p_id=>wwv_flow_imp.id(251837866529494636)
+,p_web_src_module_id=>wwv_flow_imp.id(251822723124471375)
+,p_name=>'id_beneficiario_iugu'
+,p_param_type=>'HEADER'
+,p_data_type=>'VARCHAR2'
+,p_is_required=>false
+);
+wwv_flow_imp_shared.create_web_source_param(
+ p_id=>wwv_flow_imp.id(251838177461495081)
+,p_web_src_module_id=>wwv_flow_imp.id(251822723124471375)
+,p_name=>'atualizado_desde'
+,p_param_type=>'HEADER'
+,p_data_type=>'VARCHAR2'
+,p_is_required=>false
+);
+wwv_flow_imp_shared.create_web_source_param(
+ p_id=>wwv_flow_imp.id(251838465102495639)
+,p_web_src_module_id=>wwv_flow_imp.id(251822723124471375)
+,p_name=>'parametro'
+,p_param_type=>'HEADER'
+,p_data_type=>'VARCHAR2'
+,p_is_required=>false
+);
+wwv_flow_imp_shared.create_web_source_param(
+ p_id=>wwv_flow_imp.id(251838839487496195)
+,p_web_src_module_id=>wwv_flow_imp.id(251822723124471375)
+,p_name=>'data_expiracao'
+,p_param_type=>'HEADER'
+,p_data_type=>'VARCHAR2'
+,p_is_required=>false
+);
+wwv_flow_imp_shared.create_web_source_param(
+ p_id=>wwv_flow_imp.id(251839051172496660)
+,p_web_src_module_id=>wwv_flow_imp.id(251822723124471375)
+,p_name=>'pagos_ate'
+,p_param_type=>'HEADER'
+,p_data_type=>'VARCHAR2'
+,p_is_required=>false
+);
+wwv_flow_imp_shared.create_web_source_param(
+ p_id=>wwv_flow_imp.id(251839431062497509)
+,p_web_src_module_id=>wwv_flow_imp.id(251822723124471375)
+,p_name=>'pagos_a_partir'
+,p_param_type=>'HEADER'
+,p_data_type=>'VARCHAR2'
+,p_is_required=>false
+);
+wwv_flow_imp_shared.create_web_source_param(
+ p_id=>wwv_flow_imp.id(251839689908498129)
+,p_web_src_module_id=>wwv_flow_imp.id(251822723124471375)
+,p_name=>'criados_ate'
+,p_param_type=>'HEADER'
+,p_data_type=>'VARCHAR2'
+,p_is_required=>false
+);
+wwv_flow_imp_shared.create_web_source_param(
+ p_id=>wwv_flow_imp.id(251839984035498648)
+,p_web_src_module_id=>wwv_flow_imp.id(251822723124471375)
+,p_name=>'criados_a_partir'
+,p_param_type=>'HEADER'
+,p_data_type=>'VARCHAR2'
+,p_is_required=>false
+);
+wwv_flow_imp_shared.create_web_source_param(
+ p_id=>wwv_flow_imp.id(251840289666499071)
+,p_web_src_module_id=>wwv_flow_imp.id(251822723124471375)
+,p_name=>'comecar'
+,p_param_type=>'HEADER'
+,p_data_type=>'VARCHAR2'
+,p_is_required=>false
+);
+wwv_flow_imp_shared.create_web_source_param(
+ p_id=>wwv_flow_imp.id(251840596043499549)
+,p_web_src_module_id=>wwv_flow_imp.id(251822723124471375)
+,p_name=>'limite'
+,p_param_type=>'HEADER'
+,p_data_type=>'VARCHAR2'
+,p_is_required=>false
+);
+wwv_flow_imp_shared.create_web_source_param(
+ p_id=>wwv_flow_imp.id(252837967908323292)
+,p_web_src_module_id=>wwv_flow_imp.id(251822723124471375)
+,p_name=>'apex_bd'
+,p_param_type=>'HEADER'
+,p_data_type=>'VARCHAR2'
+,p_is_required=>false
+,p_value=>'1'
+);
+wwv_flow_imp_shared.create_web_source_operation(
+ p_id=>wwv_flow_imp.id(251822876990471386)
+,p_web_src_module_id=>wwv_flow_imp.id(251822723124471375)
+,p_operation=>'GET'
+,p_database_operation=>'FETCH_COLLECTION'
+,p_url_pattern=>'.'
+,p_force_error_for_http_404=>false
+,p_allow_fetch_all_rows=>false
+);
+wwv_flow_imp.component_end;
+end;
+/

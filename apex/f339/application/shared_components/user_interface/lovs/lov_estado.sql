@@ -1,0 +1,30 @@
+prompt --application/shared_components/user_interface/lovs/lov_estado
+begin
+--   Manifest
+--     LOV_ESTADO
+--   Manifest End
+wwv_flow_imp.component_begin (
+ p_version_yyyy_mm_dd=>'2024.11.30'
+,p_release=>'24.2.11'
+,p_default_workspace_id=>14422258495952708
+,p_default_application_id=>339
+,p_default_id_offset=>119132433203042183
+,p_default_owner=>'RMSOWN'
+);
+wwv_flow_imp_shared.create_list_of_values(
+ p_id=>wwv_flow_imp.id(410274085670790501)
+,p_lov_name=>'LOV_ESTADO'
+,p_lov_query=>wwv_flow_string.join(wwv_flow_t_varchar2(
+'SELECT DISTINCT NOME_UF,',
+'       SIGLA_UF',
+'  FROM RMS_IBGE_UF',
+'ORDER BY SIGLA_UF'))
+,p_source_type=>'SQL'
+,p_location=>'LOCAL'
+,p_return_column_name=>'SIGLA_UF'
+,p_display_column_name=>'NOME_UF'
+,p_version_scn=>1
+);
+wwv_flow_imp.component_end;
+end;
+/
