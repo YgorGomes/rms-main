@@ -1,9 +1,23 @@
-prompt --application/pages/page_00006
+prompt --application/set_environment
+set define off verify off feedback off
+whenever sqlerror exit sql.sqlcode rollback
+--------------------------------------------------------------------------------
+--
+-- Oracle APEX export file
+--
+-- You should run this script using a SQL client connected to the database as
+-- the owner (parsing schema) of the application or as a database user with the
+-- APEX_ADMINISTRATOR_ROLE role.
+--
+-- This export file has been automatically generated. Modifying this file is not
+-- supported by Oracle and can lead to unexpected application and/or instance
+-- behavior now or in the future.
+--
+-- NOTE: Calls to apex_application_install override the defaults below.
+--
+--------------------------------------------------------------------------------
 begin
---   Manifest
---     PAGE: 00006
---   Manifest End
-wwv_flow_imp.component_begin (
+wwv_flow_imp.import_begin (
  p_version_yyyy_mm_dd=>'2024.11.30'
 ,p_release=>'24.2.11'
 ,p_default_workspace_id=>14422258495952708
@@ -11,11 +25,40 @@ wwv_flow_imp.component_begin (
 ,p_default_id_offset=>119132433203042183
 ,p_default_owner=>'RMSOWN'
 );
+end;
+/
+ 
+prompt APPLICATION 339 - Portal RMS v2 - TESTE GIT
+--
+-- Application Export:
+--   Application:     339
+--   Name:            Portal RMS v2 - TESTE GIT
+--   Exported By:     RMSOWN
+--   Flashback:       0
+--   Export Type:     Page Export
+--   Manifest
+--     PAGE: 6
+--   Manifest End
+--   Version:         24.2.11
+--   Instance ID:     9264151943567432
+--
+
+begin
+null;
+end;
+/
+prompt --application/pages/delete_00006
+begin
+wwv_flow_imp_page.remove_page (p_flow_id=>wwv_flow.g_flow_id, p_page_id=>6);
+end;
+/
+prompt --application/pages/page_00006
+begin
 wwv_flow_imp_page.create_page(
  p_id=>6
 ,p_name=>'RMS-HOME'
 ,p_alias=>'PNM-HOME'
-,p_step_title=>'Home RMS '
+,p_step_title=>'Home NOVO RMS '
 ,p_welcome_text=>wwv_flow_string.join(wwv_flow_t_varchar2(
 '<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">',
 '<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>',
@@ -1905,6 +1948,14 @@ wwv_flow_imp_page.create_page_process(
 ,p_error_display_location=>'INLINE_IN_NOTIFICATION'
 ,p_internal_uid=>57452325902222060
 );
-wwv_flow_imp.component_end;
 end;
 /
+prompt --application/end_environment
+begin
+wwv_flow_imp.import_end(p_auto_install_sup_obj => nvl(wwv_flow_application_install.get_auto_install_sup_obj, false)
+);
+commit;
+end;
+/
+set verify on feedback on define on
+prompt  ...done
