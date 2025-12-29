@@ -1,0 +1,106 @@
+prompt --application/shared_components/data_profiles/apiepharma
+begin
+--   Manifest
+--     DATA PROFILE: apiEpharma
+--   Manifest End
+wwv_flow_imp.component_begin (
+ p_version_yyyy_mm_dd=>'2024.11.30'
+,p_release=>'24.2.11'
+,p_default_workspace_id=>14422258495952708
+,p_default_application_id=>339
+,p_default_id_offset=>119132433203042183
+,p_default_owner=>'RMSOWN'
+);
+wwv_flow_imp_shared.create_data_profile(
+ p_id=>wwv_flow_imp.id(409895997422018522)
+,p_name=>'apiEpharma'
+,p_format=>'JSON'
+,p_use_raw_json_selectors=>false
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(409896191516018525)
+,p_data_profile_id=>wwv_flow_imp.id(409895997422018522)
+,p_name=>'ID'
+,p_sequence=>1
+,p_column_type=>'DATA'
+,p_data_type=>'NUMBER'
+,p_has_time_zone=>false
+,p_selector=>'id'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(409896492873018525)
+,p_data_profile_id=>wwv_flow_imp.id(409895997422018522)
+,p_name=>'PMC'
+,p_sequence=>2
+,p_column_type=>'DATA'
+,p_data_type=>'NUMBER'
+,p_has_time_zone=>false
+,p_selector=>'pmc'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(409896831809018525)
+,p_data_profile_id=>wwv_flow_imp.id(409895997422018522)
+,p_name=>'TIPO'
+,p_sequence=>3
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'tipo'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(409897060129018525)
+,p_data_profile_id=>wwv_flow_imp.id(409895997422018522)
+,p_name=>'DESCONTO'
+,p_sequence=>4
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_has_time_zone=>false
+,p_selector=>'desconto'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(409897391730018525)
+,p_data_profile_id=>wwv_flow_imp.id(409895997422018522)
+,p_name=>'SUBSIDIO'
+,p_sequence=>5
+,p_column_type=>'DATA'
+,p_data_type=>'NUMBER'
+,p_has_time_zone=>false
+,p_selector=>'subsidio'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(409897656964018525)
+,p_data_profile_id=>wwv_flow_imp.id(409895997422018522)
+,p_name=>'LABORATORIO'
+,p_sequence=>6
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'laboratorio'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(409897980813018526)
+,p_data_profile_id=>wwv_flow_imp.id(409895997422018522)
+,p_name=>'APRESENTACAO'
+,p_sequence=>7
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'apresentacao'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(409898256529018526)
+,p_data_profile_id=>wwv_flow_imp.id(409895997422018522)
+,p_name=>'PRINCIPIOATIVO'
+,p_sequence=>8
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'principioAtivo'
+);
+wwv_flow_imp.component_end;
+end;
+/

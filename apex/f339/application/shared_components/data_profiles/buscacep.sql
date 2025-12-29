@@ -1,0 +1,86 @@
+prompt --application/shared_components/data_profiles/buscacep
+begin
+--   Manifest
+--     DATA PROFILE: buscaCEP
+--   Manifest End
+wwv_flow_imp.component_begin (
+ p_version_yyyy_mm_dd=>'2024.11.30'
+,p_release=>'24.2.11'
+,p_default_workspace_id=>14422258495952708
+,p_default_application_id=>339
+,p_default_id_offset=>119132433203042183
+,p_default_owner=>'RMSOWN'
+);
+wwv_flow_imp_shared.create_data_profile(
+ p_id=>wwv_flow_imp.id(367958895717767763)
+,p_name=>'buscaCEP'
+,p_format=>'JSON'
+,p_use_raw_json_selectors=>false
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(367986837988433610)
+,p_data_profile_id=>wwv_flow_imp.id(367958895717767763)
+,p_name=>'UF'
+,p_sequence=>1
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'uf'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(367987391952433611)
+,p_data_profile_id=>wwv_flow_imp.id(367958895717767763)
+,p_name=>'CEP'
+,p_sequence=>2
+,p_column_type=>'DATA'
+,p_data_type=>'NUMBER'
+,p_has_time_zone=>false
+,p_selector=>'cep'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(367987891047433611)
+,p_data_profile_id=>wwv_flow_imp.id(367958895717767763)
+,p_name=>'IBGE'
+,p_sequence=>3
+,p_column_type=>'DATA'
+,p_data_type=>'NUMBER'
+,p_has_time_zone=>false
+,p_selector=>'ibge'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(367988394098433611)
+,p_data_profile_id=>wwv_flow_imp.id(367958895717767763)
+,p_name=>'BAIRRO'
+,p_sequence=>4
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'bairro'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(367988920634433611)
+,p_data_profile_id=>wwv_flow_imp.id(367958895717767763)
+,p_name=>'LOCALIDADE'
+,p_sequence=>5
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'localidade'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(367989387830433612)
+,p_data_profile_id=>wwv_flow_imp.id(367958895717767763)
+,p_name=>'LOGRADOURO'
+,p_sequence=>6
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'logradouro'
+);
+wwv_flow_imp.component_end;
+end;
+/

@@ -1,0 +1,194 @@
+prompt --application/shared_components/data_profiles/cobrancadiretaiugu
+begin
+--   Manifest
+--     DATA PROFILE: cobrancaDiretaIugu
+--   Manifest End
+wwv_flow_imp.component_begin (
+ p_version_yyyy_mm_dd=>'2024.11.30'
+,p_release=>'24.2.11'
+,p_default_workspace_id=>14422258495952708
+,p_default_application_id=>339
+,p_default_id_offset=>119132433203042183
+,p_default_owner=>'RMSOWN'
+);
+wwv_flow_imp_shared.create_data_profile(
+ p_id=>wwv_flow_imp.id(245155459487590853)
+,p_name=>'cobrancaDiretaIugu'
+,p_format=>'JSON'
+,p_use_raw_json_selectors=>false
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(245161345888616307)
+,p_data_profile_id=>wwv_flow_imp.id(245155459487590853)
+,p_name=>'LR'
+,p_sequence=>1
+,p_column_type=>'DATA'
+,p_data_type=>'NUMBER'
+,p_has_time_zone=>false
+,p_selector=>'LR'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(245161788043616307)
+,p_data_profile_id=>wwv_flow_imp.id(245155459487590853)
+,p_name=>'BIN'
+,p_sequence=>2
+,p_column_type=>'DATA'
+,p_data_type=>'NUMBER'
+,p_has_time_zone=>false
+,p_selector=>'bin'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(245162327762616308)
+,p_data_profile_id=>wwv_flow_imp.id(245155459487590853)
+,p_name=>'PDF'
+,p_sequence=>3
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'pdf'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(245162798122616308)
+,p_data_profile_id=>wwv_flow_imp.id(245155459487590853)
+,p_name=>'URL'
+,p_sequence=>4
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'url'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(245163335079616308)
+,p_data_profile_id=>wwv_flow_imp.id(245155459487590853)
+,p_name=>'TOKEN'
+,p_sequence=>5
+,p_column_type=>'DATA'
+,p_data_type=>'NUMBER'
+,p_has_time_zone=>false
+,p_selector=>'token'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(245163781909616309)
+,p_data_profile_id=>wwv_flow_imp.id(245155459487590853)
+,p_name=>'STATUS'
+,p_sequence=>6
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'status'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(245164318595616309)
+,p_data_profile_id=>wwv_flow_imp.id(245155459487590853)
+,p_name=>'SUCESSO'
+,p_sequence=>7
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'sucesso'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(245164785367616309)
+,p_data_profile_id=>wwv_flow_imp.id(245155459487590853)
+,p_name=>'BANDEIRA'
+,p_sequence=>8
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'bandeira'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(245165341960616309)
+,p_data_profile_id=>wwv_flow_imp.id(245155459487590853)
+,p_name=>'IDFATURA'
+,p_sequence=>9
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'idFatura'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(245165803504616309)
+,p_data_profile_id=>wwv_flow_imp.id(245155459487590853)
+,p_name=>'MENSAGEM'
+,p_sequence=>10
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'mensagem'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(245166321918616310)
+,p_data_profile_id=>wwv_flow_imp.id(245155459487590853)
+,p_name=>'REVERSIVEL'
+,p_sequence=>11
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'reversivel'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(245166810690616310)
+,p_data_profile_id=>wwv_flow_imp.id(245155459487590853)
+,p_name=>'IDENTIFICACAO'
+,p_sequence=>12
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'identificacao'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(245167322563616310)
+,p_data_profile_id=>wwv_flow_imp.id(245155459487590853)
+,p_name=>'IDBENEFICIARIO'
+,p_sequence=>13
+,p_column_type=>'DATA'
+,p_data_type=>'NUMBER'
+,p_has_time_zone=>false
+,p_selector=>'idBeneficiario'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(245167760375616310)
+,p_data_profile_id=>wwv_flow_imp.id(245155459487590853)
+,p_name=>'IDBENEFICIARIOIUGU'
+,p_sequence=>14
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'idBeneficiarioIugu'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(245168326285616310)
+,p_data_profile_id=>wwv_flow_imp.id(245155459487590853)
+,p_name=>'MENSAGEMINFORMATIVA'
+,p_sequence=>15
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'mensagemInformativa'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(248126719742613963)
+,p_data_profile_id=>wwv_flow_imp.id(245155459487590853)
+,p_name=>'MESSAGE'
+,p_sequence=>16
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'message'
+);
+wwv_flow_imp.component_end;
+end;
+/

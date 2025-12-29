@@ -1,0 +1,174 @@
+prompt --application/shared_components/data_profiles/epharmafarmacia
+begin
+--   Manifest
+--     DATA PROFILE: ePharmaFarmacia
+--   Manifest End
+wwv_flow_imp.component_begin (
+ p_version_yyyy_mm_dd=>'2024.11.30'
+,p_release=>'24.2.11'
+,p_default_workspace_id=>14422258495952708
+,p_default_application_id=>339
+,p_default_id_offset=>119132433203042183
+,p_default_owner=>'RMSOWN'
+);
+wwv_flow_imp_shared.create_data_profile(
+ p_id=>wwv_flow_imp.id(410247612427417397)
+,p_name=>'ePharmaFarmacia'
+,p_format=>'JSON'
+,p_use_raw_json_selectors=>false
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(410247818256417402)
+,p_data_profile_id=>wwv_flow_imp.id(410247612427417397)
+,p_name=>'UF'
+,p_sequence=>1
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'uf'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(410248109552417402)
+,p_data_profile_id=>wwv_flow_imp.id(410247612427417397)
+,p_name=>'CEP'
+,p_sequence=>2
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_has_time_zone=>false
+,p_selector=>'cep'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(410248412109417402)
+,p_data_profile_id=>wwv_flow_imp.id(410247612427417397)
+,p_name=>'LOJA'
+,p_sequence=>3
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'loja'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(410248683870417402)
+,p_data_profile_id=>wwv_flow_imp.id(410247612427417397)
+,p_name=>'REDE'
+,p_sequence=>4
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'rede'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(410248957911417402)
+,p_data_profile_id=>wwv_flow_imp.id(410247612427417397)
+,p_name=>'BAIRRO'
+,p_sequence=>5
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'bairro'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(410249310416417403)
+,p_data_profile_id=>wwv_flow_imp.id(410247612427417397)
+,p_name=>'CIDADE'
+,p_sequence=>6
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'cidade'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(410249578548417403)
+,p_data_profile_id=>wwv_flow_imp.id(410247612427417397)
+,p_name=>'ESTADO'
+,p_sequence=>7
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'estado'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(410249937352417403)
+,p_data_profile_id=>wwv_flow_imp.id(410247612427417397)
+,p_name=>'ENDERECO'
+,p_sequence=>8
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'endereco'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(410250169532417403)
+,p_data_profile_id=>wwv_flow_imp.id(410247612427417397)
+,p_name=>'LATITUDE'
+,p_sequence=>9
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'latitude'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(410250453798417403)
+,p_data_profile_id=>wwv_flow_imp.id(410247612427417397)
+,p_name=>'TELEFONE'
+,p_sequence=>10
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'telefone'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(410250790779417403)
+,p_data_profile_id=>wwv_flow_imp.id(410247612427417397)
+,p_name=>'DISTANCIA'
+,p_sequence=>11
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'distancia'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(410251092418417403)
+,p_data_profile_id=>wwv_flow_imp.id(410247612427417397)
+,p_name=>'LONGITUDE'
+,p_sequence=>12
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'longitude'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(410251358149417403)
+,p_data_profile_id=>wwv_flow_imp.id(410247612427417397)
+,p_name=>'COMPLEMENTO'
+,p_sequence=>13
+,p_column_type=>'DATA'
+,p_data_type=>'VARCHAR2'
+,p_max_length=>4000
+,p_has_time_zone=>false
+,p_selector=>'complemento'
+);
+wwv_flow_imp_shared.create_data_profile_col(
+ p_id=>wwv_flow_imp.id(410251687891417404)
+,p_data_profile_id=>wwv_flow_imp.id(410247612427417397)
+,p_name=>'TIPOATENDIMENTO'
+,p_sequence=>14
+,p_column_type=>'DATA'
+,p_data_type=>'NUMBER'
+,p_has_time_zone=>false
+,p_selector=>'tipoAtendimento'
+);
+wwv_flow_imp.component_end;
+end;
+/

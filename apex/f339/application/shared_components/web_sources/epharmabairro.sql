@@ -1,0 +1,73 @@
+prompt --application/shared_components/web_sources/epharmabairro
+begin
+--   Manifest
+--     WEB SOURCE: ePharmaBairro
+--   Manifest End
+wwv_flow_imp.component_begin (
+ p_version_yyyy_mm_dd=>'2024.11.30'
+,p_release=>'24.2.11'
+,p_default_workspace_id=>14422258495952708
+,p_default_application_id=>339
+,p_default_id_offset=>119132433203042183
+,p_default_owner=>'RMSOWN'
+);
+wwv_flow_imp_shared.create_web_source_module(
+ p_id=>wwv_flow_imp.id(410256074206431743)
+,p_name=>'ePharmaBairro'
+,p_static_id=>'ePharma'
+,p_web_source_type=>'NATIVE_HTTP'
+,p_data_profile_id=>wwv_flow_imp.id(410255641316431742)
+,p_remote_server_id=>wwv_flow_imp.id(34807443490847760)
+,p_url_path_prefix=>'/apiprod/epharma/rede-credenciada/bairros'
+,p_pass_ecid=>true
+,p_version_scn=>1
+);
+wwv_flow_imp_shared.create_web_source_param(
+ p_id=>wwv_flow_imp.id(410256653557431743)
+,p_web_src_module_id=>wwv_flow_imp.id(410256074206431743)
+,p_name=>'x-api-key'
+,p_param_type=>'HEADER'
+,p_data_type=>'VARCHAR2'
+,p_is_required=>false
+,p_value=>'WFZxCLMipX5a1CwqbywRr4ey4GQvOhDi7nLxc6Kw'
+,p_is_static=>true
+);
+wwv_flow_imp_shared.create_web_source_param(
+ p_id=>wwv_flow_imp.id(410257068536431744)
+,p_web_src_module_id=>wwv_flow_imp.id(410256074206431743)
+,p_name=>'plano'
+,p_param_type=>'QUERY_STRING'
+,p_data_type=>'VARCHAR2'
+,p_is_required=>false
+,p_value=>'60201'
+,p_is_static=>true
+);
+wwv_flow_imp_shared.create_web_source_param(
+ p_id=>wwv_flow_imp.id(410257460273431744)
+,p_web_src_module_id=>wwv_flow_imp.id(410256074206431743)
+,p_name=>'cidade'
+,p_param_type=>'QUERY_STRING'
+,p_data_type=>'VARCHAR2'
+,p_is_required=>false
+,p_value=>'SANTOS'
+);
+wwv_flow_imp_shared.create_web_source_param(
+ p_id=>wwv_flow_imp.id(410257936541431744)
+,p_web_src_module_id=>wwv_flow_imp.id(410256074206431743)
+,p_name=>'uf'
+,p_param_type=>'QUERY_STRING'
+,p_data_type=>'VARCHAR2'
+,p_is_required=>false
+,p_value=>'SP'
+);
+wwv_flow_imp_shared.create_web_source_operation(
+ p_id=>wwv_flow_imp.id(410256348153431743)
+,p_web_src_module_id=>wwv_flow_imp.id(410256074206431743)
+,p_operation=>'GET'
+,p_database_operation=>'FETCH_COLLECTION'
+,p_url_pattern=>'.'
+,p_force_error_for_http_404=>false
+);
+wwv_flow_imp.component_end;
+end;
+/
